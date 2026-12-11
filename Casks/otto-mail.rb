@@ -1,6 +1,6 @@
 cask "otto-mail" do
-  version "0.8.1"
-  sha256 "46184d9ec5c26ff497f1d2e4a33524164d568eb8929b49d5bca31c7b803b0f92"
+  version "0.8.2"
+  sha256 "d16429d19e153f3937119619ac5496eb94ae307b87baa2fa8a65875495a638d6"
 
   url "https://github.com/thielem/homebrew-tap/releases/download/otto-mail-v#{version}/OttoMail-#{version}.zip"
   name "Otto Mail"
